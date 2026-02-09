@@ -38,7 +38,7 @@
 
 10 мс
 
-![Uploading изображение.png…]()
+<img width="1280" height="655" alt="изображение" src="https://github.com/user-attachments/assets/2efe00a3-a181-486b-b3a2-c3dd11d8ab2c" />
 
 
 ## Сравнение с исходной версией
