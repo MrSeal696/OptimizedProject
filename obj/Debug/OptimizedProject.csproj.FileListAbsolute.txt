@@ -1,0 +1,7 @@
+C:\Users\vlada\source\repos\OptimizedProject\OptimizedProject\obj\Debug\OptimizedProject.csproj.AssemblyReference.cache
+C:\Users\vlada\source\repos\OptimizedProject\OptimizedProject\obj\Debug\OptimizedProject.csproj.CoreCompileInputs.cache
+C:\Users\vlada\source\repos\OptimizedProject\OptimizedProject\bin\Debug\OptimizedProject.exe.config
+C:\Users\vlada\source\repos\OptimizedProject\OptimizedProject\bin\Debug\OptimizedProject.exe
+C:\Users\vlada\source\repos\OptimizedProject\OptimizedProject\bin\Debug\OptimizedProject.pdb
+C:\Users\vlada\source\repos\OptimizedProject\OptimizedProject\obj\Debug\OptimizedProject.exe
+C:\Users\vlada\source\repos\OptimizedProject\OptimizedProject\obj\Debug\OptimizedProject.pdb
